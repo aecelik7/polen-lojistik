@@ -260,7 +260,7 @@ headOffice: "Hauptsitz:",
 fieldOperations: "Flächenoperationen:",
 fieldDescription:
 "10.080 m² Zolllagerfläche im Innen- und Außenbereich.",
-rights: "Alle Rechte vorbehalten.",
+rights: "Alle Rechte vorbehalten.", credit: "Entwickelt von",
 tagline: "Zolllager & Logistikoperationen",
 },
 contactForm: {
