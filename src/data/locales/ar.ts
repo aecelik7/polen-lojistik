@@ -63,7 +63,7 @@ export const ar = {
       quickDescription: "يمكنكم التواصل معنا مباشرة عبر واتساب بخصوص طلباتكم التشغيلية.",
       footerLabel: "WhatsApp",
     },
-    footer: { corporate: "الشركة", operations: "مركز العمليات", headOffice: "المقر الرئيسي:", fieldOperations: "العمليات الميدانية:", fieldDescription: "10,080 م² من المساحات الجمركية الداخلية والخارجية.", rights: "جميع الحقوق محفوظة.", tagline: "المستودعات الجمركية والعمليات اللوجستية" },
+    footer: { corporate: "الشركة", operations: "مركز العمليات", headOffice: "المقر الرئيسي:", fieldOperations: "العمليات الميدانية:", fieldDescription: "10,080 م² من المساحات الجمركية الداخلية والخارجية.", rights: "جميع الحقوق محفوظة.", credit: "تطوير:", tagline: "المستودعات الجمركية والعمليات اللوجستية" },
     contactForm: { subject: "نموذج التواصل عبر موقع بولن لوجستيك", name: "الاسم الكامل", company: "اسم الشركة", phone: "الهاتف", email: "البريد الإلكتروني", message: "الرسالة", namePlaceholder: "الاسم واللقب", companyPlaceholder: "اسم شركتكم", phonePlaceholder: "رقم الهاتف", emailPlaceholder: "name@company.com", messagePlaceholder: "يرجى توضيح طلبكم أو رسالتكم...", submit: "إرسال بالبريد الإلكتروني", note: "يفتح زر الإرسال تطبيق البريد الافتراضي متضمناً المعلومات التي أدخلتموها." },
     pages: {
       home: { title: "بولن للتخزين والخدمات اللوجستية | حلول التخزين واللوجستيات", description: "عمليات موثوقة للمستودعات الجمركية والتخزين والخدمات اللوجستية بخبرة 25 عاماً." },

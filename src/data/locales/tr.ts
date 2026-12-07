@@ -243,7 +243,7 @@ export const tr = {
       headOffice: "Genel Merkez:",
       fieldOperations: "Saha Operasyonları:",
       fieldDescription: "Ambarlı Gümrük Müdürlüğü’ne bağlı 10.080 m² gümrüklü açık ve kapalı saha.",
-      rights: "Tüm hakları saklıdır.",
+      rights: "Tüm hakları saklıdır.", credit: "Yazılım:",
       tagline: "Gümrüklü Antrepo & Lojistik Operasyonları",
     },
     contactForm: {
